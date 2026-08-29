@@ -168,7 +168,7 @@ BOT_I18N = {
             "📊 <b>Quota:</b> <code>{quota}</code>\n"
             "⌛ <b>Expiry:</b> <code>{expiry}</code>\n\n"
             "🔗 <b>Primary Config Link:</b>\n<code>{link}</code>\n\n"
-            "🌐 <b>Subscription URL:</b>\n<code>{sub}</code>"
+            
         ),
         "unlimited": "Unlimited",
         "days_fmt": "{days} days",
@@ -207,7 +207,7 @@ BOT_I18N = {
             "📊 <b>Quota:</b> <code>{quota}</code>\n"
             "⌛ <b>Expiry:</b> <code>{expiry}</code>\n\n"
             "🔗 <b>Primary Config Link:</b>\n<code>{link}</code>\n\n"
-            "🌐 <b>Subscription URL:</b>\n<code>{sub}</code>"
+            
         ),
         "addip_guide": (
             "🌐 <b>How to add Clean IP:</b>\n\n"
@@ -292,8 +292,7 @@ BOT_I18N = {
             "📊 <b>حجم:</b> <code>{quota}</code>\n"
             "⌛ <b>انقضا:</b> <code>{expiry}</code>\n\n"
             "🔗 <b>لینک اصلی کانفیگ:</b>\n<code>{link}</code>\n\n"
-            "🌐 <b>آدرس اشتراک:</b>\n<code>{sub}</code>"
-        ),
+            
         "unlimited": "نامحدود",
         "days_fmt": "{days} روز",
         "addaddr_format": "❌ فرمت: <code>/addaddr [آی‌پی_یا_دامنه]</code>",
@@ -331,7 +330,7 @@ BOT_I18N = {
             "📊 <b>حجم:</b> <code>{quota}</code>\n"
             "⌛ <b>انقضا:</b> <code>{expiry}</code>\n\n"
             "🔗 <b>لینک اصلی کانفیگ:</b>\n<code>{link}</code>\n\n"
-            "🌐 <b>آدرس اشتراک:</b>\n<code>{sub}</code>"
+            
         ),
         "addip_guide": (
             "🌐 <b>راهنمای افزودن آی‌پی تمیز:</b>\n\n"
